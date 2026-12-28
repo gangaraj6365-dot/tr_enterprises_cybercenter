@@ -1,100 +1,148 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="T R Enterprises Cyber Centre & Online Services at KG Lakkenahalli Cross. Aadhaar assistance, PAN, voter ID, PVC cards, printing, online applications and more.">
-<title>T R Enterprises | Cyber Centre & Online Services</title>
+<title>T R Enterprises | Cyber Centre</title>
 <style>
-:root{--green:#087a45;--deep:#064c32;--gold:#ffc84a;--ink:#17251e;--muted:#5d6b63;--pale:#eff8f2}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
-header{background:var(--deep);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0002}
-.nav{max-width:1120px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{font-weight:800;font-size:21px;letter-spacing:.4px}.brand span{color:var(--gold);display:block;font-size:11px;letter-spacing:1.2px}
-nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:600}nav a:hover{color:var(--gold)}
-.hero{background:linear-gradient(120deg,#064c32eF,#087a45e8),radial-gradient(circle at 80% 20%,#ffffff55,transparent 35%);color:#fff;padding:76px 22px 70px}
-.hero-inner{max-width:1120px;margin:auto}.eyebrow{color:var(--gold);font-weight:700;letter-spacing:2px;font-size:13px}
-h1{font-size:clamp(36px,6vw,58px);line-height:1.08;margin:12px 0 16px;max-width:750px}
-.hero p{font-size:18px;max-width:680px;color:#e8f5ec}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-block;padding:13px 20px;border-radius:8px;text-decoration:none;font-weight:700}.primary{background:var(--gold);color:#183322}.secondary{border:1px solid #fff;color:#fff}
-.wrap{max-width:1120px;margin:auto;padding:58px 22px}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:30px;margin:0 0 8px;color:var(--deep)}.section-head p{margin:0;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{border:1px solid #dcebe1;border-radius:12px;padding:21px;background:#fff;box-shadow:0 5px 18px #0a5a2910}.service .ico{font-size:27px}.service h3{margin:8px 0 6px;color:var(--deep);font-size:18px}.service p{margin:0;color:var(--muted);font-size:14px}
-.highlight{background:var(--pale)}.two{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.two h2{color:var(--deep);font-size:30px;line-height:1.2}.ticks{padding:0;list-style:none}.ticks li{margin:10px 0}.ticks li:before{content:"✓";color:var(--green);font-weight:900;margin-right:10px}
-.contact-card{background:var(--deep);color:#fff;border-radius:16px;padding:28px}.contact-card h2{color:#fff;margin-top:0}.contact-card a{color:var(--gold);font-weight:700}.contact-lines p{margin:12px 0}
-footer{background:#092d20;color:#dcebe1;text-align:center;padding:24px 18px;font-size:13px}
-.small{font-size:12px;color:#b9d3c4}
-@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}.grid{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.hero{padding:55px 22px}}
-@media(max-width:480px){.grid{grid-template-columns:1fr}.wrap{padding:42px 18px}nav a{font-size:13px}}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#183327;line-height:1.6}
+header{background:#064c32;color:white;padding:20px;text-align:center}
+header h1{margin:0;font-size:30px}
+header p{color:#ffce50;margin:5px}
+nav{background:#087a45;padding:13px;text-align:center}
+nav a{color:white;text-decoration:none;margin:0 12px;font-weight:bold}
+.hero{background:linear-gradient(120deg,#064c32,#13965b);color:white;text-align:center;padding:65px 20px}
+.hero h2{font-size:38px;margin:0}
+.hero p{font-size:18px}
+.btn{display:inline-block;background:#ffce50;color:#173b29;padding:12px 22px;text-decoration:none;border-radius:7px;font-weight:bold;margin:10px}
+section{padding:45px 20px;max-width:1100px;margin:auto}
+h2{text-align:center;color:#087a45}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{padding:22px;border:1px solid #d5e8dc;border-radius:12px;box-shadow:0 3px 12px #0001;background:white}
+.card h3{color:#087a45;margin-top:5px}
+.card p{font-size:14px}
+.about{background:#eff8f2;max-width:none}
+.about-content{max-width:1100px;margin:auto}
+.contact{background:#064c32;color:white;text-align:center;padding:40px 20px}
+.contact h2{color:#ffce50}
+.contact a{color:#ffce50;font-weight:bold}
+footer{background:#092d20;color:white;text-align:center;padding:22px}
+footer p{margin:5px}
+@media(max-width:600px){
+.hero h2{font-size:29px}
+nav a{display:inline-block;margin:5px}
+}
 </style>
 </head>
 <body>
+
 <header>
-  <div class="nav">
-    <div class="brand">T R ENTERPRISES <span>CYBER CENTRE & ONLINE SERVICES</span></div>
-    <nav aria-label="Main navigation">
-      <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
-    </nav>
-  </div>
+<h1>T R ENTERPRISES</h1>
+<p>CYBER CENTRE & ONLINE SERVICES</p>
+<p>ಸಕಲ ಆನ್‌ಲೈನ್ ಸೇವೆಗಳು ಒಂದೇ ಸೂರಿನಡಿ</p>
 </header>
-<main>
-<section class="hero" id="home">
-  <div class="hero-inner">
-    <div class="eyebrow">YOUR DIGITAL SERVICE CENTRE</div>
-    <h1>All Your Online Services, In One Place.</h1>
-    <p>Reliable assistance for online applications, identity cards, certificates, printing, PVC cards and more.</p>
-    <div class="actions">
-      <a class="btn primary" href="https://wa.me/917090406365" target="_blank" rel="noopener">WhatsApp: 7090406365</a>
-      <a class="btn secondary" href="#services">Explore Services</a>
-    </div>
-  </div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>ALL ONLINE SERVICES AVAILABLE HERE</h2>
+<p>Your Trusted Cyber Centre & Digital Service Point</p>
+<p>KG Lakkenahalli Cross, Karnataka</p>
+<a class="btn" href="https://wa.me/917090406365">WhatsApp Us</a>
+<a class="btn" href="tel:7090406365">Call Now</a>
+</div>
+
+<section id="services">
+<h2>OUR SERVICES</h2>
+<div class="services">
+
+<div class="card">
+<h3>🪪 Aadhaar Services</h3>
+<p>New Aadhaar assistance, Name Correction, DOB Correction, Address Change, Mobile Number Update and other available Aadhaar services.</p>
+</div>
+
+<div class="card">
+<h3>💳 Smart Cards & PVC Cards</h3>
+<p>PAN Card, Voter ID, Driving Licence, RC Card, Ayushman Card, Senior Citizen Card, E-Shram Card and PVC Card Printing.</p>
+</div>
+
+<div class="card">
+<h3>🏡 Land & Revenue Records</h3>
+<p>RTC, EC (Encumbrance Certificate), Village Map, Survey Sketch, Tippani, MR, Khatha Extract and 11E Sketch.</p>
+</div>
+
+<div class="card">
+<h3>📄 Government Services</h3>
+<p>Caste Certificate, Income Certificate, Residential Certificate, Ration Card, Nadakacheri, Old Age Pension and Widow Pension.</p>
+</div>
+
+<div class="card">
+<h3>🖨️ Printing Services</h3>
+<p>Colour Xerox, Black & White Xerox, Printouts, A4 Lamination, PVC Cards, Passport Size Photos and Photo Printing.</p>
+</div>
+
+<div class="card">
+<h3>🎓 Education & Jobs</h3>
+<p>Scholarship Applications, Job Applications, Udyam Registration, Labour Card and EPFO Services.</p>
+</div>
+
+<div class="card">
+<h3>🚌 Ticket Bookings</h3>
+<p>IRCTC Train Tickets, Bus Booking, RedBus, Flight Booking and Pooja Seva Bookings.</p>
+</div>
+
+<div class="card">
+<h3>📜 Certificates & Documents</h3>
+<p>Rental Agreement, Lease Agreement, Affidavit, Family Tree, Marriage Certificate and Police Verification.</p>
+</div>
+
+<div class="card">
+<h3>💰 Other Services</h3>
+<p>Money Transfer, Life Certificate (Jeevan Pramaan), Health Card and other online services.</p>
+</div>
+
+</div>
 </section>
 
-<section class="wrap" id="services">
-  <div class="section-head"><h2>Our Services</h2><p>ಸಕಲ ಆನ್‌ಲೈನ್ ಸೇವೆಗಳು ಒಂದೇ ಸೂರಿನಡಿ</p></div>
-  <div class="grid">
-    <article class="service"><div class="ico">🪪</div><h3>Aadhaar Assistance</h3><p>New Aadhaar guidance and correction-related assistance, including name, date of birth, address and mobile update guidance.</p></article>
-    <article class="service"><div class="ico">💳</div><h3>Cards & Documents</h3><p>PAN card, Voter ID, Driving Licence, RC, Ayushman card, e-Shram and senior citizen card assistance.</p></article>
-    <article class="service"><div class="ico">🏡</div><h3>Land & Revenue Records</h3><p>RTC, EC (Encumbrance Certificate), village map, survey sketch, Tippani, MR and Khatha-related applications.</p></article>
-    <article class="service"><div class="ico">📄</div><h3>Government Services</h3><p>Caste and income certificate, ration card, Nadakacheri services, pensions, Udyam registration and Jeevan Pramaan.</p></article>
-    <article class="service"><div class="ico">🖨️</div><h3>Printing & PVC Cards</h3><p>Colour and black-and-white printouts, photocopy, lamination, PVC cards and passport-size photos.</p></article>
-    <article class="service"><div class="ico">🚌</div><h3>Bookings & Applications</h3><p>IRCTC, bus and flight booking assistance, job applications, scholarships and other online forms.</p></article>
-    <article class="service"><div class="ico">🧾</div><h3>Certificates & Agreements</h3><p>Rental and lease agreement typing, affidavits, family tree and document-related assistance.</p></article>
-    <article class="service"><div class="ico">💸</div><h3>Money Transfer</h3><p>Money transfer assistance and other available digital services.</p></article>
-    <article class="service"><div class="ico">🛡️</div><h3>Other Online Services</h3><p>Life certificate, police verification applications and various citizen service applications.</p></article>
-  </div>
-</section>
+<div class="about" id="about">
+<div class="about-content" style="padding:35px 20px">
+<h2>ABOUT T R ENTERPRISES</h2>
+<p style="text-align:center">
+T R Enterprises Cyber Centre & Online Services provides assistance
+for online applications, government services, printing, Xerox,
+PVC cards and various digital services.
+</p>
+<h3 style="text-align:center;color:#087a45">Proprietor: Gangaraj</h3>
+</div>
+</div>
 
-<section class="highlight" id="about">
-  <div class="wrap two">
-    <div>
-      <div class="eyebrow" style="color:var(--green)">WELCOME TO T R ENTERPRISES</div>
-      <h2>Helpful service. Easy access. Local support.</h2>
-      <p>Visit our cyber centre for assistance with everyday digital services and document needs. Our aim is to make online processes simpler and more convenient.</p>
-      <ul class="ticks">
-        <li>Friendly assistance for online applications</li>
-        <li>Printing, photocopy and lamination services</li>
-        <li>PVC and smart-card printing services</li>
-        <li>Convenient local service point</li>
-      </ul>
-      <p class="small" style="color:#5d6b63">Note: Government approvals, eligibility and processing times depend on the relevant department. Aadhaar services are subject to authorised-centre availability.</p>
-    </div>
-    <div class="contact-card" id="contact">
-      <h2>Visit or Contact Us</h2>
-      <div class="contact-lines">
-        <p>📍 <strong>Location:</strong><br>KG Lakkenahalli Cross, Karnataka</p>
-        <p>📞 <strong>Phone:</strong><br><a href="tel:+917090406365">7090406365</a></p>
-        <p>💬 <strong>WhatsApp:</strong><br><a href="https://wa.me/917090406365" target="_blank" rel="noopener">Chat with us</a></p>
-      </div>
-      <a class="btn primary" href="https://wa.me/917090406365" target="_blank" rel="noopener">Contact Now</a>
-    </div>
-  </div>
-</section>
-</main>
+<div class="contact" id="contact">
+<h2>CONTACT US</h2>
+<p><strong>T R ENTERPRISES</strong></p>
+<p>Proprietor: Gangaraj</p>
+<p>📍 KG Lakkenahalli Cross, Karnataka</p>
+<p>📞 7090406365</p>
+<p>
+<a href="tel:7090406365">Call Us</a> |
+<a href="https://wa.me/917090406365">WhatsApp</a>
+</p>
+</div>
+
 <footer>
-  <strong>T R ENTERPRISES – CYBER CENTRE & ONLINE SERVICES</strong><br>
-  KG Lakkenahalli Cross · Phone: 7090406365
-  <p class="small">This is an independent service centre website and is not an official government website.</p>
-  <p class="small">© 2026 T R Enterprises. All rights reserved.</p>
+<p><strong>T R ENTERPRISES</strong></p>
+<p>Cyber Centre & Online Services</p>
+<p>Proprietor: Gangaraj</p>
+<p>Phone: 7090406365</p>
+<p>© 2026 All Rights Reserved</p>
+<p style="font-size:12px">Independent service centre. Not an official government website.</p>
 </footer>
+
 </body>
 </html>
